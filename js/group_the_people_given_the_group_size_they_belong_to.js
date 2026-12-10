@@ -29,8 +29,6 @@
 // 1 <= n <= 500
 // 1 <= groupSizes[i] <= n
 
-function groupThePeople (groupSizes) {
-    
 function groupThePeople(groupSizes) {
     const groups = new Map();
     const result = [];
