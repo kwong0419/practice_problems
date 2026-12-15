@@ -49,3 +49,5 @@ FROM students;
 -- PostgreSQL: ALTER TABLE students ALTER COLUMN grade TYPE INT;
 -- MySQL:      ALTER TABLE students MODIFY COLUMN grade INT;
 
+-- Pandas Solution:
+import pandas as pd
